@@ -4,3 +4,5 @@ def main():
     draw_square(num)
     draw_square(2*num - 2)
 main()
+print("hello")
+
